@@ -4,6 +4,7 @@ project:
   #execute-dir: project
   render:
     - "*.qmd"
+    - "assignments/ppa-final/index.qmd"
     - "!Practice/week5_lab_challenge.qmd"
     - "!Practice/week9_lab_chicago.qmd"
 execute-dir: project

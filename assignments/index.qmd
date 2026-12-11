@@ -9,4 +9,3 @@ listing:
   sort-ui: false
   filter-ui: false
 ---
-
